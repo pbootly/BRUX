@@ -159,4 +159,3 @@ This project is licensed under the GNU General Public License v2.0 - see the [LI
 
 - [SlackBuilds.org](https://slackbuilds.org/) for providing the SlackBuild repository
 - The Slackware community for their continued support and contributions
-sudo mv brux /usr/local/bin/
